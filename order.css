@@ -1,0 +1,203 @@
+/**
+ * Sweet Crumbs - Order Page Styles
+ */
+
+.order-hero {
+  padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-2xl);
+  background: linear-gradient(135deg, var(--sage), var(--cream-alt));
+  text-align: center;
+}
+
+.order-hero h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.order-hero p {
+  color: var(--text-muted);
+}
+
+/* Order layout */
+.order-layout {
+  padding: var(--space-xl) var(--space-md);
+}
+
+@media (min-width: 992px) {
+  .order-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: var(--space-2xl);
+    align-items: start;
+  }
+}
+
+/* Cart section */
+.order-cart {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-xl);
+}
+
+.order-cart h2 {
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--lavender);
+}
+
+.order-cart__empty {
+  text-align: center;
+  padding: var(--space-xl);
+  color: var(--text-muted);
+}
+
+.order-cart__empty p {
+  margin-bottom: var(--space-md);
+}
+
+.order-cart__empty .btn {
+  margin-top: var(--space-sm);
+}
+
+.order-cart__items {
+  margin-bottom: var(--space-lg);
+}
+
+.order-cart__item {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md) 0;
+  border-bottom: 1px solid var(--lavender);
+}
+
+.order-cart__item:last-child {
+  border-bottom: none;
+}
+
+.order-cart__item-image {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.order-cart__item-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-cart__item-name {
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.order-cart__item-price {
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+}
+
+.order-cart__item-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.order-cart__qty {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  border: 2px solid var(--lavender);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.order-cart__qty button {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  background: var(--cream);
+  transition: background var(--transition-fast);
+}
+
+.order-cart__qty button:hover {
+  background: var(--blush);
+}
+
+.order-cart__qty span {
+  min-width: 36px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.order-cart__remove {
+  padding: var(--space-xs);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  transition: color var(--transition-fast);
+}
+
+.order-cart__remove:hover {
+  color: #c0392b;
+}
+
+.order-cart__total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding-top: var(--space-md);
+  border-top: 2px solid var(--lavender);
+}
+
+/* Checkout form */
+.order-checkout {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  padding: var(--space-lg);
+  position: sticky;
+  top: 100px;
+}
+
+.order-checkout h2 {
+  margin-bottom: var(--space-lg);
+}
+
+.order-checkout .btn-primary {
+  width: 100%;
+  padding: var(--space-md);
+  font-size: 1.125rem;
+  margin-top: var(--space-md);
+}
+
+/* Success message */
+.order-success {
+  display: none;
+  text-align: center;
+  padding: var(--space-2xl);
+}
+
+.order-success.is-visible {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .order-success.is-visible {
+    grid-column: 1 / -1;
+  }
+}
+
+.order-success h3 {
+  color: var(--sage-dark);
+  margin-bottom: var(--space-md);
+}
+
+.order-success p {
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+}

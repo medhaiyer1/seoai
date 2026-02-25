@@ -1,0 +1,145 @@
+/**
+ * Sweet Crumbs - Menu Page Styles
+ */
+
+.menu-hero {
+  padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-2xl);
+  background: linear-gradient(135deg, var(--blush), var(--cream-alt));
+  text-align: center;
+}
+
+.menu-hero h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.menu-hero p {
+  color: var(--text-muted);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Filter tabs */
+.menu-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+  padding: 0 var(--space-md);
+}
+
+.menu-filters__btn {
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-full);
+  font-weight: 500;
+  background: var(--cream);
+  color: var(--text-dark);
+  border: 2px solid var(--lavender);
+  transition: all var(--transition-fast);
+}
+
+.menu-filters__btn:hover {
+  border-color: var(--blush-dark);
+  background: var(--blush);
+}
+
+.menu-filters__btn--active {
+  background: var(--blush-dark);
+  border-color: var(--blush-dark);
+  color: var(--white);
+}
+
+/* Menu grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  padding: 0 var(--space-md) var(--space-3xl);
+}
+
+@media (min-width: 576px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.menu-card {
+  cursor: pointer;
+  position: relative;
+}
+
+.menu-card .card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.menu-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: auto;
+  padding-top: var(--space-sm);
+  gap: var(--space-sm);
+}
+
+.menu-card .btn-cart {
+  padding: var(--space-xs) var(--space-md);
+  font-size: 0.875rem;
+  background: var(--sage-dark);
+  color: var(--text-dark);
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+}
+
+.menu-card .btn-cart:hover {
+  background: var(--sage);
+}
+
+/* Modal */
+.modal {
+  position: relative;
+  padding: var(--space-xl);
+}
+
+.modal__image {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+}
+
+.modal__title {
+  margin-bottom: var(--space-xs);
+}
+
+.modal__price {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: var(--space-md);
+}
+
+.modal__desc {
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+  line-height: 1.7;
+}
+
+.modal__actions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.modal__actions .btn-primary {
+  flex: 1;
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Sweet Crumbs pastry shop - our story, our chef, and our passion for handcrafted treats.">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>About Us | Sweet Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/about.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">Sweet Crumbs</a>
+      <nav class="navbar__nav">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link navbar__link--active">About</a>
+        <a href="order.html" class="navbar__link">Order</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="admin.html" class="navbar__link">Admin</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="navbar__overlay" id="navOverlay" aria-hidden="true"></div>
+  <nav class="navbar__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <div class="navbar__nav">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="menu.html" class="navbar__link">Menu</a>
+      <a href="about.html" class="navbar__link navbar__link--active">About</a>
+      <a href="order.html" class="navbar__link">Order</a>
+      <a href="contact.html" class="navbar__link">Contact</a>
+      <a href="admin.html" class="navbar__link">Admin</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="about-hero">
+      <div class="container">
+        <h1>Our Story</h1>
+        <p>Where passion meets pastry</p>
+      </div>
+    </section>
+
+    <section class="about-story">
+      <div class="container">
+        <h2>A Dream Baked Into Reality</h2>
+        <p>Sweet Crumbs began in a small kitchen with a big dream: to bring joy through carefully crafted pastries. What started as a home baker's passion project has grown into a beloved neighborhood bakery.</p>
+        <p>Every morning, we wake before dawn to mix, fold, and bake. We believe that the best pastries come from patience, premium ingredients, and a genuine love for the craft. No shortcuts, no compromise.</p>
+        <p>Our doors opened five years ago, and we've been honored to serve our community ever since. Whether it's your daily croissant or a celebration cake, we put our heart into every bite.</p>
+      </div>
+    </section>
+
+    <section class="about-gallery">
+      <div class="container">
+        <h2 class="section-title">Behind the Scenes</h2>
+        <div class="about-gallery__grid">
+          <div class="about-gallery__item">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=300&h=300&fit=crop&auto=format&q=80" alt="Baker preparing dough" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          </div>
+          <div class="about-gallery__item about-gallery__item--tall">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=300&fit=crop&auto=format&q=80" alt="Pastry display case" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          </div>
+          <div class="about-gallery__item">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=300&h=300&fit=crop&auto=format&q=80" alt="Fresh croissants" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          </div>
+          <div class="about-gallery__item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=300&h=300&fit=crop&auto=format&q=80" alt="Cake display" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          </div>
+          <div class="about-gallery__item">
+            <img src="https://images.unsplash.com/photo-1517433670267-08abbd4be630?w=300&h=300&fit=crop&auto=format&q=80" alt="Macarons on display" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <h3 class="footer__title">Sweet Crumbs</h3>
+        <p>Handcrafted pastries, baked with love.</p>
+      </div>
+      <nav class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">&copy; Sweet Crumbs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

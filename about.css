@@ -1,0 +1,124 @@
+/**
+ * Sweet Crumbs - About Page Styles
+ */
+
+.about-hero {
+  padding: calc(80px + var(--space-2xl)) var(--space-md) var(--space-2xl);
+  background: linear-gradient(135deg, var(--lavender), var(--cream-alt));
+  text-align: center;
+}
+
+.about-hero h1 {
+  margin-bottom: var(--space-sm);
+}
+
+.about-hero p {
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Story section */
+.about-story {
+  background: var(--cream);
+}
+
+.about-story .container {
+  max-width: 800px;
+}
+
+.about-story h2 {
+  margin-bottom: var(--space-lg);
+}
+
+.about-story p {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+  margin-bottom: var(--space-md);
+}
+
+/* Chef section */
+.about-chef {
+  background: var(--sage);
+}
+
+.about-chef__grid {
+  display: grid;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .about-chef__grid {
+    grid-template-columns: 1fr 1.5fr;
+    gap: var(--space-2xl);
+  }
+}
+
+.about-chef__image {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.about-chef__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+
+.about-chef__content h2 {
+  margin-bottom: var(--space-md);
+}
+
+.about-chef__content p {
+  color: var(--text-dark);
+  line-height: 1.8;
+  margin-bottom: var(--space-md);
+}
+
+/* Image gallery - soft staggered layout */
+.about-gallery {
+  background: var(--blush);
+}
+
+.about-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (min-width: 576px) {
+  .about-gallery__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.about-gallery__grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-fast);
+}
+
+.about-gallery__grid img:hover {
+  transform: scale(1.03);
+}
+
+.about-gallery__grid .about-gallery__item--wide {
+  grid-column: span 2;
+}
+
+@media (min-width: 576px) {
+  .about-gallery__grid .about-gallery__item--wide {
+    grid-column: span 1;
+  }
+
+  .about-gallery__grid .about-gallery__item--tall {
+    grid-row: span 2;
+  }
+}

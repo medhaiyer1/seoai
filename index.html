@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Crumbs - Handcrafted pastries, baked with love. Discover our cakes, croissants, tarts and seasonal treats.">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>Sweet Crumbs | Handcrafted Pastries</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">Sweet Crumbs</a>
+      <nav class="navbar__nav">
+        <a href="index.html" class="navbar__link navbar__link--active">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="order.html" class="navbar__link">Order</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="admin.html" class="navbar__link">Admin</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="navbar__overlay" id="navOverlay" aria-hidden="true"></div>
+  <nav class="navbar__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <div class="navbar__nav">
+      <a href="index.html" class="navbar__link navbar__link--active">Home</a>
+      <a href="menu.html" class="navbar__link">Menu</a>
+      <a href="about.html" class="navbar__link">About</a>
+      <a href="order.html" class="navbar__link">Order</a>
+      <a href="contact.html" class="navbar__link">Contact</a>
+      <a href="admin.html" class="navbar__link">Admin</a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__shapes" aria-hidden="true">
+        <span class="hero__shape hero__shape--1"></span>
+        <span class="hero__shape hero__shape--2"></span>
+        <span class="hero__shape hero__shape--3"></span>
+      </div>
+      <div class="hero__content">
+        <h1 class="hero__title">Handcrafted Pastries, Baked with Love</h1>
+        <p class="hero__tagline">Fresh, elegant treats made daily in the heart of town</p>
+        <a href="order.html" class="btn btn-primary hero__cta">Order Now</a>
+      </div>
+    </section>
+
+    <!-- Featured Pastries -->
+    <section class="featured" id="featured">
+      <div class="container">
+        <h2 class="section-title">Featured Pastries</h2>
+        <div class="featured__grid">
+          <a href="menu.html" class="card featured__card">
+            <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?w=400&h=300&fit=crop&auto=format&q=80" alt="Chocolate cake slice" class="card__image" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+            <div class="card__content">
+              <h3 class="card__title">Chocolate Ganache</h3>
+              <p class="card__desc">Rich dark chocolate with silky ganache</p>
+              <span class="card__price">₹540</span>
+            </div>
+          </a>
+          <a href="menu.html" class="card featured__card">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&h=300&fit=crop&auto=format&q=80" alt="Butter croissant" class="card__image" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+            <div class="card__content">
+              <h3 class="card__title">Butter Croissant</h3>
+              <p class="card__desc">Flaky layers of golden perfection</p>
+              <span class="card__price">₹330</span>
+            </div>
+          </a>
+          <a href="menu.html" class="card featured__card">
+            <img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=400&h=300&fit=crop&auto=format&q=80" alt="Berry tart" class="card__image" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+            <div class="card__content">
+              <h3 class="card__title">Berry Tart</h3>
+              <p class="card__desc">Seasonal berries on buttery shortcrust</p>
+              <span class="card__price">₹580</span>
+            </div>
+          </a>
+          <a href="menu.html" class="card featured__card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop&auto=format&q=80" alt="Birthday cake" class="card__image" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+            <div class="card__content">
+              <h3 class="card__title">Vanilla Celebration</h3>
+              <p class="card__desc">Light vanilla sponge with cream</p>
+              <span class="card__price">₹3,740</span>
+            </div>
+          </a>
+        </div>
+        <div class="featured__cta">
+          <a href="menu.html" class="btn btn-secondary">View Full Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview" id="about-preview">
+      <div class="container about-preview__grid">
+        <div class="about-preview__text">
+          <h2 class="section-title">Our Story</h2>
+          <p>Sweet Crumbs began in a small kitchen with a big dream: to bring joy through carefully crafted pastries. Every morning we bake with premium ingredients and a passion for perfection.</p>
+          <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="about-preview__image">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&h=400&fit=crop&auto=format&q=80" alt="Pastry chef at work" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <div class="testimonials__carousel">
+          <div class="testimonials__track">
+            <blockquote class="testimonial">
+              <p>"The best croissants in town! Always fresh and buttery."</p>
+              <cite>— Emma L.</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p>"Sweet Crumbs made our wedding cake and it was perfect."</p>
+              <cite>— James & Sarah</cite>
+            </blockquote>
+            <blockquote class="testimonial">
+              <p>"Cozy space and amazing pastries. A true hidden gem."</p>
+              <cite>— Michael R.</cite>
+            </blockquote>
+          </div>
+          <div class="testimonials__dots" aria-label="Carousel navigation">
+            <button class="testimonials__dot testimonials__dot--active" data-index="0" aria-label="Slide 1"></button>
+            <button class="testimonials__dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="testimonials__dot" data-index="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Gallery -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <h2 class="section-title">@sweetcrumbs</h2>
+        <div class="gallery__grid">
+          <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=300&fit=crop&auto=format&q=80" alt="Pastry display" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          <img src="https://images.unsplash.com/photo-1517433670267-08abbd4be630?w=300&h=300&fit=crop&auto=format&q=80" alt="Macarons" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=300&fit=crop&auto=format&q=80" alt="Cake slice" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=300&h=300&fit=crop&auto=format&q=80" alt="Pastry with coffee" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=300&h=300&fit=crop&auto=format&q=80" alt="Fresh croissants" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+          <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=300&fit=crop&auto=format&q=80" alt="Dessert slice" loading="lazy" referrerpolicy="no-referrer" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" id="newsletter">
+      <div class="container newsletter__inner">
+        <h2 class="section-title">Stay Sweet</h2>
+        <p>Subscribe for new flavors, seasonal offers, and bakery news.</p>
+        <form class="newsletter__form" id="newsletterForm" novalidate>
+          <div class="form-group">
+            <label for="newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Your email" required>
+            <span class="error" id="newsletterError" role="alert"></span>
+          </div>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <h3 class="footer__title">Sweet Crumbs</h3>
+        <p>Handcrafted pastries, baked with love.</p>
+      </div>
+      <nav class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">&copy; Sweet Crumbs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

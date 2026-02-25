@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order your favorite Sweet Crumbs pastries online. Easy checkout and pickup.">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>Order Online | Sweet Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">Sweet Crumbs</a>
+      <nav class="navbar__nav">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="about.html" class="navbar__link">About</a>
+        <a href="order.html" class="navbar__link navbar__link--active">Order</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+        <a href="admin.html" class="navbar__link">Admin</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="navbar__overlay" id="navOverlay" aria-hidden="true"></div>
+  <nav class="navbar__mobile" id="mobileNav" aria-label="Mobile navigation">
+    <div class="navbar__nav">
+      <a href="index.html" class="navbar__link">Home</a>
+      <a href="menu.html" class="navbar__link">Menu</a>
+      <a href="about.html" class="navbar__link">About</a>
+      <a href="order.html" class="navbar__link navbar__link--active">Order</a>
+      <a href="contact.html" class="navbar__link">Contact</a>
+      <a href="admin.html" class="navbar__link">Admin</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="order-hero">
+      <div class="container">
+        <h1>Order Online</h1>
+        <p>Your favorites, ready for pickup</p>
+      </div>
+    </section>
+
+    <div class="container order-layout">
+      <div class="order-cart">
+        <h2>Your Order</h2>
+        <div class="order-cart__empty" id="cartEmpty">
+          <p>Your cart is empty.</p>
+          <a href="menu.html" class="btn btn-primary">Browse Menu</a>
+        </div>
+        <div class="order-cart__content" id="cartContent" style="display: none;">
+          <div class="order-cart__items" id="cartItems">
+            <!-- Populated by JS -->
+          </div>
+          <div class="order-cart__total">
+            <span>Total</span>
+            <span id="cartTotal">₹0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="order-checkout" id="checkoutSection">
+        <h2>Checkout</h2>
+        <form class="checkout-form" id="checkoutForm" novalidate>
+          <div class="form-group">
+            <label for="checkout-name">Name *</label>
+            <input type="text" id="checkout-name" name="name" placeholder="Your name" required>
+            <span class="error" id="errorName" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-email">Email *</label>
+            <input type="email" id="checkout-email" name="email" placeholder="your@email.com" required>
+            <span class="error" id="errorEmail" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-phone">Phone *</label>
+            <input type="tel" id="checkout-phone" name="phone" placeholder="8105025665" required>
+            <span class="error" id="errorPhone" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-address">Pickup Address *</label>
+            <input type="text" id="checkout-address" name="address" placeholder="Yelahanka A Sector New Town, Bengaluru, Karnataka, India" required>
+            <span class="error" id="errorAddress" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="checkout-notes">Order Notes</label>
+            <textarea id="checkout-notes" name="notes" placeholder="Special requests, allergies, preferred pickup time..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="checkoutSubmit">Place Order</button>
+        </form>
+      </div>
+
+      <div class="order-success" id="orderSuccess">
+        <h3>Thank you!</h3>
+        <p>Your order has been received. We'll have it ready for pickup soon. You'll receive a confirmation email shortly.</p>
+        <a href="menu.html" class="btn btn-secondary">Continue Shopping</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <h3 class="footer__title">Sweet Crumbs</h3>
+        <p>Handcrafted pastries, baked with love.</p>
+      </div>
+      <nav class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="order.html">Order</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+      </div>
+      <p class="footer__copy">&copy; Sweet Crumbs. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>

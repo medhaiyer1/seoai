@@ -1,0 +1,126 @@
+/**
+ * Sweet Crumbs - Admin Page Styles
+ */
+
+.admin-main {
+  padding: calc(80px + var(--space-xl)) var(--space-md) var(--space-2xl);
+}
+
+.admin-subtitle {
+  color: var(--text-muted);
+  margin-bottom: var(--space-lg);
+}
+
+.admin-actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+}
+
+@media (min-width: 768px) {
+  .admin-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 992px) {
+  .admin-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.admin-card {
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-card__image {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.admin-card__content {
+  padding: var(--space-md);
+  flex: 1;
+}
+
+.admin-card__title {
+  margin-bottom: var(--space-xs);
+}
+
+.admin-card__meta {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.admin-card__actions {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: auto;
+}
+
+.admin-card__actions .btn {
+  flex: 1;
+  font-size: 0.875rem;
+  padding: var(--space-xs) var(--space-sm);
+}
+
+.btn-danger {
+  background: #e74c3c;
+  color: var(--white);
+  border: none;
+}
+
+.btn-danger:hover {
+  background: #c0392b;
+}
+
+.admin-modal {
+  max-width: 500px;
+  padding: var(--space-xl);
+}
+
+.admin-modal h2 {
+  margin-bottom: var(--space-lg);
+}
+
+.admin-modal .form-group {
+  margin-bottom: var(--space-md);
+}
+
+.admin-modal select {
+  width: 100%;
+  padding: var(--space-sm) var(--space-md);
+  border: 2px solid var(--lavender);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.admin-modal select:focus {
+  outline: none;
+  border-color: var(--brown);
+}
+
+.modal-actions {
+  display: flex;
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.modal-actions .btn {
+  flex: 1;
+}

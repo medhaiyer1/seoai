@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Crumbs Admin - Manage menu products">
+  <meta name="theme-color" content="#FFFBF5">
+  <title>Admin | Sweet Crumbs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar__logo">Sweet Crumbs</a>
+      <nav class="navbar__nav">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="menu.html" class="navbar__link">Menu</a>
+        <a href="admin.html" class="navbar__link navbar__link--active">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="container">
+      <h1>Manage Products</h1>
+      <p class="admin-subtitle">Add, edit, or remove menu items. Changes are saved locally.</p>
+
+      <div class="admin-actions">
+        <button type="button" class="btn btn-primary" id="btnAdd">+ Add Product</button>
+        <button type="button" class="btn btn-secondary" id="btnReset">Reset to Default</button>
+      </div>
+
+      <div class="admin-grid" id="adminGrid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Product Modal (Create/Edit) -->
+  <div class="modal-overlay" id="productModalOverlay" aria-hidden="true">
+    <div class="modal admin-modal" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+      <h2 id="modalTitle">Add Product</h2>
+      <form id="productForm">
+        <input type="hidden" id="productId">
+        <div class="form-group">
+          <label for="productName">Name *</label>
+          <input type="text" id="productName" required placeholder="e.g. Chocolate Cake">
+        </div>
+        <div class="form-group">
+          <label for="productCategory">Category *</label>
+          <select id="productCategory" required>
+            <option value="cakes">Cakes</option>
+            <option value="croissants">Croissants</option>
+            <option value="tarts">Tarts</option>
+            <option value="seasonal">Seasonal</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="productPrice">Price (₹) *</label>
+          <input type="number" id="productPrice" required min="1" step="1" placeholder="e.g. 500">
+        </div>
+        <div class="form-group">
+          <label for="productShortDesc">Short Description *</label>
+          <input type="text" id="productShortDesc" required placeholder="Brief tagline">
+        </div>
+        <div class="form-group">
+          <label for="productFullDesc">Full Description *</label>
+          <textarea id="productFullDesc" required placeholder="Detailed description"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="productImage">Image URL *</label>
+          <input type="url" id="productImage" required placeholder="https://...">
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-secondary" id="modalCancel">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

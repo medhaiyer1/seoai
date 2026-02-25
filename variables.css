@@ -1,0 +1,59 @@
+/**
+ * Sweet Crumbs - Design System Variables
+ * Baby pink, lavender, cream, beige with brown hints
+ */
+
+:root {
+  /* Color palette - more visible, higher saturation */
+  --baby-pink: #F5C6CB;
+  --baby-pink-dark: #E8A5AD;
+  --lavender: #D8CEE8;
+  --lavender-dark: #B8A9D4;
+  --cream: #FFF9F0;
+  --cream-alt: #F8F0E3;
+  --beige: #EDE4D4;
+  --beige-dark: #D9CCB8;
+  --brown: #7A5C3E;
+  --brown-light: #967755;
+  --brown-dark: #5C4532;
+  
+  /* Legacy aliases for compatibility */
+  --blush: var(--baby-pink);
+  --blush-dark: var(--baby-pink-dark);
+  --sage: var(--beige);
+  --sage-dark: var(--beige-dark);
+  
+  /* Neutrals */
+  --white: #FFFFFF;
+  --text-dark: #4A3828;
+  --text-muted: #6B5344;
+  
+  /* Shadows - stronger for visibility */
+  --shadow-soft: 0 4px 20px rgba(92, 69, 50, 0.12);
+  --shadow-hover: 0 8px 30px rgba(92, 69, 50, 0.18);
+  --shadow-card: 0 2px 12px rgba(92, 69, 50, 0.1);
+  
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  
+  /* Typography */
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+}
